@@ -1,0 +1,17 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+requests>=2.31
+numpy>=1.26
+pillow>=10.0
+faiss-cpu>=1.8
+scikit-learn
+# Model packages
+# No NVIDIA GPU? Install the smaller CPU build of PyTorch FIRST:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+open_clip_torch
+transformers
+huggingface_hub
+pydicom          # only needed if your own images are DICOM (.dcm)
